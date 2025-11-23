@@ -1,0 +1,6 @@
+langgraph
+langchain-google-genai
+gradio
+duckduckgo-search
+python-dotenv
+langchain-community
